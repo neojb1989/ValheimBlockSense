@@ -61,15 +61,9 @@ namespace JotunnModStub
                 if (healthBar == null)
                     continue;
 
-                //
-                // Default bar color
-                //
                 Color color =
-                    new Color(
-                        0.8f,
-                        0.1f,
-                        0.1f,
-                        1f);
+                    Configs.ParseColor(
+                        Configs.DefaultHex.Value);
 
                 if (CombatState.Predictions.TryGetValue(
                     character,
@@ -78,38 +72,60 @@ namespace JotunnModStub
                     switch (prediction)
                     {
                         case Prediction.Cyan:
-                            color = Color.cyan;
+
+                            color =
+                                Configs.ParseColor(
+                                    Configs.BlockHex.Value);
+
                             SetAlertText(
                                 alerted,
-                                "<color=#00FFFF>!</color>");
+                                $"<color={Configs.BlockHex.Value}>!</color>");
                             break;
 
                         case Prediction.CyanYellow:
-                            color = Color.cyan;
+
+                            color =
+                                Configs.ParseColor(
+                                    Configs.BlockHex.Value);
+
                             SetAlertText(
                                 alerted,
-                                "<color=#00FFFF>!</color><color=#FFFF00>!</color>");
+                                $"<color={Configs.BlockHex.Value}>!</color>" +
+                                $"<color={Configs.ParryHex.Value}>!</color>");
                             break;
 
                         case Prediction.Yellow:
-                            color = Color.yellow;
+
+                            color =
+                                Configs.ParseColor(
+                                    Configs.ParryHex.Value);
+
                             SetAlertText(
                                 alerted,
-                                "<color=#FFFF00>!!</color>");
+                                $"<color={Configs.ParryHex.Value}>!!</color>");
                             break;
 
                         case Prediction.YellowMagenta:
-                            color = Color.yellow;
+
+                            color =
+                                Configs.ParseColor(
+                                    Configs.ParryHex.Value);
+
                             SetAlertText(
                                 alerted,
-                                "<color=#FFFF00>!!</color><color=#FF00FF>!</color>");
+                                $"<color={Configs.ParryHex.Value}>!!</color>" +
+                                $"<color={Configs.DodgeHex.Value}>!</color>");
                             break;
 
                         case Prediction.Magenta:
-                            color = Color.magenta;
+
+                            color =
+                                Configs.ParseColor(
+                                    Configs.DodgeHex.Value);
+
                             SetAlertText(
                                 alerted,
-                                "<color=#FF00FF>!!!</color>");
+                                $"<color={Configs.DodgeHex.Value}>!!!</color>");
                             break;
                     }
                 }
@@ -117,7 +133,7 @@ namespace JotunnModStub
                 {
                     SetAlertText(
                         alerted,
-                        "<color=#FF0000>!</color>");
+                        $"<color={Configs.DefaultHex.Value}>!</color>");
                 }
 
                 var setColorMethod =

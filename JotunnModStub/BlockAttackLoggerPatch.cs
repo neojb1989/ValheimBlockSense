@@ -16,13 +16,8 @@ namespace JotunnModStub
             if (hit == null)
                 return;
 
-            string attackerName =
-                attacker != null
-                    ? attacker.GetHoverName()
-                    : "Unknown";
-
-            float difficulty = Game.instance.GetDifficultyDamageScalePlayer(__instance.transform.position);
-
+            //string attackerName = attacker != null ? attacker.GetHoverName() : "Unknown";
+            //float difficulty = Game.instance.GetDifficultyDamageScalePlayer(__instance.transform.position);
             //Jotunn.Logger.LogInfo(
             //    $"DIFFICULTY={difficulty:F2} | " +
             //    $"ENEMYDAMAGERATE={Game.m_enemyDamageRate:F2}");
@@ -47,15 +42,11 @@ namespace JotunnModStub
             if (hit == null)
                 return;
 
-            var staggerFactorField = AccessTools.Field(typeof(Character), "m_staggerDamageFactor");
-
-            var staggerDamageField = AccessTools.Field(typeof(Character), "m_staggerDamage");
-
-            float staggerFactor = staggerFactorField != null ? (float)staggerFactorField.GetValue(__instance) : -1f;
-
-            float currentStagger = staggerDamageField != null ? (float)staggerDamageField.GetValue(__instance) : -1f;
-
-            float threshold = __instance.GetMaxHealth() * staggerFactor;
+            //var staggerFactorField = AccessTools.Field(typeof(Character), "m_staggerDamageFactor");
+            //var staggerDamageField = AccessTools.Field(typeof(Character), "m_staggerDamage");
+            //float staggerFactor = staggerFactorField != null ? (float)staggerFactorField.GetValue(__instance) : -1f;
+            //float currentStagger = staggerDamageField != null ? (float)staggerDamageField.GetValue(__instance) : -1f;
+            //float threshold = __instance.GetMaxHealth() * staggerFactor;
 
             //Jotunn.Logger.LogInfo(
             //    $"ENEMYDAMAGERATE={Game.m_enemyDamageRate:F2}");

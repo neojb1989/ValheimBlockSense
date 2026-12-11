@@ -21,6 +21,7 @@ namespace JotunnModStub
 
         private void Awake()
         {
+            Configs.Init(Config);
             _harmony = new Harmony("com.neojb.blockpredictor");
             _harmony.PatchAll();
             Logger.LogInfo("Block Predictor Loaded");
