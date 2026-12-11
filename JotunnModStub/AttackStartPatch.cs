@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace JotunnModStub
+namespace BlockSenseMod
 {
     [HarmonyPatch(typeof(Attack), nameof(Attack.Start))]
     public static class AttackStartPatch

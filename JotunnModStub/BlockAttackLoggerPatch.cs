@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace JotunnModStub
+namespace BlockSenseMod
 {
     [HarmonyPatch(typeof(Humanoid), "BlockAttack")]
     public static class BlockAttackLoggerPatch

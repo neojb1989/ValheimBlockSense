@@ -1,7 +1,7 @@
 ﻿using BepInEx.Configuration;
 using UnityEngine;
 
-namespace JotunnModStub
+namespace BlockSenseMod
 {
     public static class Configs
     {

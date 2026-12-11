@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace JotunnModStub
+namespace BlockSenseMod
 {
     public enum Prediction
     {

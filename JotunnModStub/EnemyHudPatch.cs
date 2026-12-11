@@ -3,7 +3,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 
-namespace JotunnModStub
+namespace BlockSenseMod
 {
     [HarmonyPatch(typeof(EnemyHud), "UpdateHuds")]
     public static class EnemyHudPatch
